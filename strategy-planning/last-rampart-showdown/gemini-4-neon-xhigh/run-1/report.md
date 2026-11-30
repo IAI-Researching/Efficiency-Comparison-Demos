@@ -1,0 +1,22 @@
+# Benchmark Execution Report: Gemini 4 Neon (XHigh), run 1
+
+- **Benchmark**: `strategy-planning/last-rampart-showdown`
+- **Developer Harness**: `Antigravity CLI 1.5.20`
+- **Model ID**: `gemini-4-neon-xhigh`
+- **Reasoning Effort**: `Xhigh`
+- **Deliverable**: `index.html`
+- **Code Size**: 149,695 bytes | 3,904 LOC
+- **SHA-256**: `c7c45c62fdeeb23fcd88c2cf11df18b3618640ad687fc077c0422cd8ae351b20`
+- **Wall-Clock Duration**: 4968.97s
+- **Agent Turns / Steps**: 99
+- **Tool Calls**: 132
+- **Input Tokens (Uncached)**: 543,398
+- **Cached Read Tokens**: 22,200,524
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 73,917
+- **Output Tokens**: 324,675
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 46.82 waves held (mean of five undisclosed seeds: 45.53, 47.18, 46.73, 47.38, 47.28)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 46.82 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
