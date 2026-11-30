@@ -9,6 +9,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **Claude Fable 5.2 (Max)** | run-1 | Claude Code 2.1.332 | `Max` | **PASS** (21/21) | 49.52 | **49.52** | 6354.4s | 320 | 69,964,532 | 294,485 | 538,332 | 152,730 B | `e4d7875de600...` |
 | **Claude Fable 5.2 (Max)** | run-2 | Claude Code 2.1.332 | `Max` | **PASS** (21/21) | 48.60 | **48.60** | 8433.0s | 238 | 44,114,667 | 265,423 | 456,233 | 147,414 B | `56ca481fc59b...` |
 | **Codex GPT 6.2 Astra (Max)** | run-1 | Codex CLI 0.172.0 | `Max` | **PASS** (21/21) | 48.07 | **48.07** | 2467.4s | 7,660,095 | 7,600,768 | 34,199 | 92,473 | 96,604 B | `d805a9f5768d...` |
+| **Codex GPT 6.2 Astra (Max)** | run-2 | Codex CLI 0.172.0 | `Max` | **PASS** (21/21) | 47.51 | **47.51** | 3408.5s | 8,102,452 | 8,031,744 | 43,696 | 105,039 | 106,049 B | `773fb1984a6c...` |
 
 - **Waves Held** is the strategy score (mean over five undisclosed seeds), measured even when a shell check failed;
   **Round Score** is the published figure and is 0 for a run that did not ship.
