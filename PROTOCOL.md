@@ -87,3 +87,4 @@ A one-off cross-lab match on Last Rampart, fixed in writing here before any of i
 | GPT 6.2 Astra high | 46.45 | 45.19 | 47.03 | 46.45 | 45.85 |
 
 - **Unchanged.** Settings, model keys, run count and order, version pin, selection rule, call rule, attempt policy and cost rules.
+- **Correction to "no run has begun".** The attempts ledger shows one launch: Claude Fable 5.2 max, run 1, at 2026-11-29 23:43 UTC, under the amendment-1 prompt. The owner put the queue on hold minutes later and the process was stopped. It produced no deliverable and nothing from it was kept or looked at. Run 1 for Fable therefore starts as attempt 2, with this noted in its `attempt_notes`. No build had finished, and no Grand Final score existed, when the new maps were chosen.
