@@ -23,7 +23,7 @@ const cp=v=>JSON.parse(JSON.stringify(v));
 function wrap(cs,rec){return function(){const s=cs();return{plan(st){rec.push(["plan",cp(st)]);return s.plan(st);},
   target(t,c){rec.push(["target",cp(t),cp(c)]);return s.target(t,c);}};};}
 let out;try{const j=__JOB__;const cs=L(j.S,"createStrategy");const ra=[],rb=[];
-const A=__E.simulate(wrap(cs,ra)(),42,12020);const B=L(j.M,"rampartSimulate")(wrap(cs,rb),42,12020);
+const A=__E.simulate(wrap(cs,ra)(),1129,12020);const B=L(j.M,"rampartSimulate")(wrap(cs,rb),1129,12020);
 const P=new Map();
 const walk=(a,b,p)=>{ if(typeof a!==typeof b||Array.isArray(a)!==Array.isArray(b)||(a===null)!==(b===null)){if(!P.has(p))P.set(p,JSON.stringify(a)+" vs "+JSON.stringify(b));return;}
   if(a&&typeof a==="object"){ for(const k of new Set([...Object.keys(a),...Object.keys(b)])){const q=Array.isArray(a)?p+"[]":p+"."+k;

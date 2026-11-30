@@ -72,3 +72,18 @@ A one-off cross-lab match on Last Rampart, fixed in writing here before any of i
 - **Same grader and seeds.** `evaluate.py`, `score.py`, `audit_views.py` and `reference/engine.js` are identical copies, and the hidden seeds are the same file. As a check, Claude Fable 5.2 xhigh run 1 from Match 1 re-grades at 47.64 with the copy, the same as its recorded score.
 - **Comparison with Match 1.** Match 2 builds differ from Match 1 in effort setting, prompt (section 8), date and harness version. The video reports Match 1 to Match 2 differences as a combined change, not as the effect of effort alone, and Neon's difference is no longer called drift at an unchanged setting.
 - **Capture.** Match 2 builds are recorded at higher quality on the video side (pixel density, GPU rendering, stills). That changes how the builds are filmed, not what they do.
+
+**Amendment 2 (2026-11-29, before any Match 2 run started).** Still no run has begun: the queue has been on hold since amendment 1. Match 2 is now the "Last Rampart Grand Final, Season 1", and it is played on new maps.
+- **New public replay seed.** The showdown `prompt.md` names seed `1129` wherever it named seed `42` as the displayed replay, the conformance seed and the `BENCH_REPORT` field (lines 3, 7, 19, 20, 140, 416 and 417; whole file sha256 `eb69f1d5c689…`). Self-check vectors A (seed `42`) and B (seed `7`) are unchanged, because the rules are unchanged. `1129` is the date of this amendment, chosen before any strategy was run on it.
+- **Five new hidden scoring seeds, and a new hidden conformance seed.** They were drawn with Python's `secrets` module and none repeats a seed used before. They live in the git-ignored `baseline/secret_seeds.last-rampart-showdown.json`, which also holds a random nonce. Commitment: the file's sha256 is `cd31a79c01866e21313bdf59fdbb756dcda3bc01fd1487ab694be976d6002917`. The file is published with the results. This replaces "the same five hidden seeds" in the registration above and "the hidden seeds are the same file" in amendment 1.
+- **Grader.** `score.py` reads the public seed from the seeds file (key `public`, 42 when absent) and `audit_views.py` simulates on 1129. Nothing else changed, and `reference/engine.js` is untouched. The runner picks `baseline/secret_seeds.<benchmark folder>.json` when it exists, so Last Rampart's own rounds keep their seeds.
+- **Check.** With the old seeds file, the changed `score.py` gives all nine round-one builds below their recorded scores. With the new file, all nine pass conformance on seed 1129 and on the new hidden seed.
+- **Comparison with round one.** Round-one scores stay as published. For the Grand Final, the round-one builds are also scored on the new maps, so the video compares like with like. Those figures were computed before any Grand Final run:
+
+| Round-one setting | Run 1 | Run 2 | Run 3 | Middle, new maps | Middle, as published |
+|---|---|---|---|---|---|
+| Claude Fable 5.2 xhigh | 48.44 | 48.25 | 46.85 | 48.25 | 47.64 |
+| Gemini 4 Neon xhigh | 48.57 | 47.76 | 46.67 | 47.76 | 47.83 |
+| GPT 6.2 Astra high | 46.45 | 45.19 | 47.03 | 46.45 | 45.85 |
+
+- **Unchanged.** Settings, model keys, run count and order, version pin, selection rule, call rule, attempt policy and cost rules.

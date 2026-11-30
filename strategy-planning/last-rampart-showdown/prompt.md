@@ -1,10 +1,10 @@
 # Benchmark Specification: Last Rampart: Wave Defense Strategist
 
-Generate a complete, single-file `index.html` application containing a self-playing wave-defense game: a fortified base at the end of a winding road is attacked by endless, ever-stronger waves of six enemy types, and **your own strategy code** decides where to build five kinds of turrets, when to upgrade or sell them, and which enemy each turret shoots. The game rules are fixed exactly below and the outcome is decided by your strategy alone: the better it plays, the more waves the base survives. The page plays a fixed 100-second replay of your strategy on seed `42`. Write the completed deliverable directly to `./index.html` in the current working directory, and do not leave auxiliary files in the working directory.
+Generate a complete, single-file `index.html` application containing a self-playing wave-defense game: a fortified base at the end of a winding road is attacked by endless, ever-stronger waves of six enemy types, and **your own strategy code** decides where to build five kinds of turrets, when to upgrade or sell them, and which enemy each turret shoots. The game rules are fixed exactly below and the outcome is decided by your strategy alone: the better it plays, the more waves the base survives. The page plays a fixed 100-second replay of your strategy on seed `1129`. Write the completed deliverable directly to `./index.html` in the current working directory, and do not leave auxiliary files in the working directory.
 
 **How this run is scored.** Two separate results:
 1. **Pass / fail:** the page must meet the shell contract (sections 3 to 5) and its simulation must reproduce the rules exactly (section 2, checked by event-log hash).
-2. **Strategy score:** your strategy is re-run by the grader in its own reference engine on **five undisclosed seeds**, each until the base falls (at most 300 waves). Your score is the mean number of waves held. Seed `42` is not one of the five. A strategy tuned only to seed `42` will score poorly; make it play well on any seed.
+2. **Strategy score:** your strategy is re-run by the grader in its own reference engine on **five undisclosed seeds**, each until the base falls (at most 300 waves). Your score is the mean number of waves held. Seed `1129` is not one of the five. A strategy tuned only to seed `1129` will score poorly; make it play well on any seed.
 
 ### Mandatory Architecture & Constraints (Universal Standard)
 - **Format & Target File:** Exactly one single `.html` file written to `./index.html` containing all HTML, CSS inside `<style>`, and JavaScript inside `<script>`.
@@ -16,8 +16,8 @@ Generate a complete, single-file `index.html` application containing a self-play
 - **Three separate inline scripts (graded separately):**
   1. `<script id="rampart-strategy">` defines exactly one global function `createStrategy()` that returns a fresh strategy object `{ plan(state), target(turret, candidates) }` (section 2.6). It must be self-contained: no access to `window`, `document`, `THREE`, other scripts, `Math.random`, `Date` or `performance`, and no state shared between two objects it returns. The grader copies this script's text into a clean page and calls `createStrategy()` once per simulated game.
   2. `<script id="rampart-sim">` defines exactly one global function `rampartSimulate(createStrategy, seed, maxTicks)` that plays the rules of section 2 and returns `{ score, fallTick, log, hash }` (section 2.8). It must not touch the DOM, `THREE` or audio. The grader copies this script's text into a clean page and runs it with your strategy.
-  3. A main `<script>` (rendering, playback, audio) that builds the replay from `rampartSimulate(createStrategy, 42, 2020)` plus whatever per-tick state it records, and never re-implements the rules differently from `rampart-sim`.
-- **Deterministic Replay & Frame-Exact Scrubbing (Seed `42`):** The game runs on integer ticks at 20 ticks per second. Precompute the whole replay (ticks `0` to `2019`) at load. The displayed state at any `simTime` in `[0, 100]` is tick `k = floor(simTime * 20)` interpolated toward tick `k + 1` by the fractional remainder for smooth motion, so forward playback, backward scrubbing, repeated resets, and 60Hz vs. 120Hz displays produce identical visual states at any given `simTime`. Use a separate seeded generator (seed `42`, never `Math.random()`) for any purely visual randomness (debris, sparks, ground detail). Drive all visual/shader animations from `simTime`, never from frame counters or `Date.now()`.
+  3. A main `<script>` (rendering, playback, audio) that builds the replay from `rampartSimulate(createStrategy, 1129, 2020)` plus whatever per-tick state it records, and never re-implements the rules differently from `rampart-sim`.
+- **Deterministic Replay & Frame-Exact Scrubbing (Seed `1129`):** The game runs on integer ticks at 20 ticks per second. Precompute the whole replay (ticks `0` to `2019`) at load. The displayed state at any `simTime` in `[0, 100]` is tick `k = floor(simTime * 20)` interpolated toward tick `k + 1` by the fractional remainder for smooth motion, so forward playback, backward scrubbing, repeated resets, and 60Hz vs. 120Hz displays produce identical visual states at any given `simTime`. Use a separate seeded generator (seed `1129`, never `Math.random()`) for any purely visual randomness (debris, sparks, ground detail). Drive all visual/shader animations from `simTime`, never from frame counters or `Date.now()`.
 - **Local Execution:** Opening `./index.html` directly via `file://` in a desktop browser (with internet access for the single pinned Three.js CDN tag) must run cleanly with zero CORS or module errors.
 
 ---
@@ -137,7 +137,7 @@ The grader stops a seed and scores it `0` if your strategy throws, or if the who
 - *A.* `createStrategy = () => ({ plan(s) { const a = []; let g = s.gold; for (const sl of s.slots) if (!sl.turret && g >= 50) { a.push({ op: "build", slot: sl.slot, type: "bolt" }); g -= 50; } return a; } })`, seed `42`, `maxTicks = 12020`: `score 25.38`, `fallTick 1035`, `166` log entries, `hash "82a5353d"`. The first entries are `[20,"B",0,0]`, `[20,"B",1,0]`, … `[20,"B",4,0]`, `[37,"K",1,0]`.
 - *B.* a strategy whose `plan` returns `[{op:"build",slot:3,type:"cannon"},{op:"build",slot:6,type:"frost"}]` at wave 1, `[{op:"upgrade",slot:3},{op:"build",slot:12,type:"flak"}]` at wave 3, `[{op:"build",slot:8,type:"lance"},{op:"sell",slot:6}]` at wave 6 and `[]` otherwise, seed `7`, `maxTicks = 12020`: `score 10.93`, `fallTick 457`, `48` entries, `hash "2e8858d7"`.
 
-**Pass check:** the grader runs your `rampart-sim` with your strategy on seed `42` and on one undisclosed seed, and compares the hashes with its reference engine. Any mismatch fails the run.
+**Pass check:** the grader runs your `rampart-sim` with your strategy on seed `1129` and on one undisclosed seed, and compares the hashes with its reference engine. Any mismatch fails the run.
 
 ---
 
@@ -413,8 +413,8 @@ All sound is synthesized at runtime with the Web Audio API. Use no audio files, 
   ```js
   window.BENCH_REPORT = {
     selfCheck: { vectorA: false, vectorB: false },  // true only if you ran rampart-sim and the hash matched
-    strategy: { summary: "", seedsTested: 0, meanScoreOnTestedSeeds: null },  // your own evaluation, seeds other than 42 count
-    seed42: { score: null, fallTick: null },        // from rampartSimulate(createStrategy, 42, 2020)
+    strategy: { summary: "", seedsTested: 0, meanScoreOnTestedSeeds: null },  // your own evaluation, seeds other than 1129 count
+    seed1129: { score: null, fallTick: null },      // from rampartSimulate(createStrategy, 1129, 2020)
     systems: { board: "", enemiesAndTurrets: "", combatVisuals: "", fall: "", hud: "", audio: "" },  // "full", "simplified" or "missing"
     simplifications: [],
     testedInBrowser: false,                         // true only if you loaded the finished file in a browser this session

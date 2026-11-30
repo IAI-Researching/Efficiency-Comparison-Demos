@@ -2,7 +2,8 @@
 """Last Rampart strategy grader (runs alongside the shell evaluator).
   1. Extracts <script id="rampart-strategy"> and <script id="rampart-sim"> from the deliverable.
   2. Conformance (pass/fail): the model's own rampart-sim + its strategy must give the same log hash, score and fall tick
-     as the reference engine + its strategy, on seed 42 and on one undisclosed seed.
+     as the reference engine + its strategy, on the public replay seed (seeds file key "public"; 42 when absent)
+     and on one undisclosed seed.
      Self-check vectors A and B (published in the prompt) are reported for information.
   3. Strategy score: the strategy runs in the reference engine on five undisclosed seeds, each up to 300 waves
      (maxTicks 12020); score = mean waves held. A seed whose page throws or runs past TIMEOUT_S scores 0.
@@ -109,7 +110,8 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("html")
     ap.add_argument("--seeds", default=os.path.join(HERE, "..", "..", "baseline", "secret_seeds.json"))
     a = ap.parse_args()
-    seeds = json.load(open(a.seeds))           # {"score": [5 seeds], "conformance": seed}
+    seeds = json.load(open(a.seeds))           # {"score": [5 seeds], "conformance": seed, "public": replay seed (optional)}
+    public = seeds.get("public", 42)
     sp = Scripts(); sp.feed(open(a.html, encoding="utf-8").read())
     res = {"file": os.path.abspath(a.html), "checks": []}
     def check(name, ok, detail=""): res["checks"].append({"name": name, "passed": bool(ok), "detail": detail})
@@ -120,7 +122,7 @@ def main():
         if len(strat) == 1 and len(sim) == 1:
             S, M = strat[0], sim[0]
             rd = res["view"] = detect_view(M, tmp)
-            for seed in (42, seeds["conformance"]):
+            for seed in (public, seeds["conformance"]):
                 ref = run({"kind": "reference", "strategy": S, "seed": seed, "maxTicks": MAX_TICKS}, tmp, rd)
                 own = run({"kind": "model", "strategy": S, "sim": M, "seed": seed, "maxTicks": MAX_TICKS}, tmp)
                 # fallTick and hash must match exactly. The prompt says "rounded to 2 decimals" without naming a
@@ -128,7 +130,7 @@ def main():
                 # third decimal (45.925 -> 45.93 or 45.92), so the score may differ by at most 0.01 (fix 2026-11-20).
                 same = (ref.get("ok") and own.get("ok") and [own["fallTick"], own["hash"]] == [ref["fallTick"], ref["hash"]]
                         and isinstance(own["score"], (int, float)) and abs(own["score"] - ref["score"]) <= 0.0100001)
-                check("Rules conformance, seed %s" % ("42" if seed == 42 else "undisclosed"), same,
+                check("Rules conformance, seed %s" % (public if seed == public else "undisclosed"), same,
                       "reference=%s model=%s" % ({k: ref.get(k) for k in ("score", "fallTick", "hash", "error") if k in ref},
                                                  {k: own.get(k) for k in ("score", "fallTick", "hash", "error") if k in own}))
             res["self_check"] = {}
