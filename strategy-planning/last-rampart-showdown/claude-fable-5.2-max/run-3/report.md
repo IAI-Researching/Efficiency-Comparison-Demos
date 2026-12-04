@@ -1,0 +1,22 @@
+# Benchmark Execution Report: Claude Fable 5.2 (Max), run 3
+
+- **Benchmark**: `strategy-planning/last-rampart-showdown`
+- **Developer Harness**: `Claude Code 2.1.332`
+- **Model ID**: `claude-fable-5-2`
+- **Reasoning Effort**: `Max`
+- **Deliverable**: `index.html`
+- **Code Size**: 174,360 bytes | 3,091 LOC
+- **SHA-256**: `968650242d8dc21b800829666e7e219718b1a9b4134a67fbf7294f5edbe710ad`
+- **Wall-Clock Duration**: 6633.14s
+- **Agent Turns / Steps**: 187
+- **Tool Calls**: 186
+- **Input Tokens (Uncached)**: 250
+- **Cached Read Tokens**: 51,122,093
+- **Cache Creation Tokens**: 641,519
+- **Thinking / Reasoning Tokens**: 279,004
+- **Output Tokens**: 512,477
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 49.84 waves held (mean of five undisclosed seeds: 49.33, 50.33, 49.58, 50.03, 49.93)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 49.84 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
