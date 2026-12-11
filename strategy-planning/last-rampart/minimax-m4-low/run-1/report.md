@@ -1,0 +1,24 @@
+# Benchmark Execution Report: MiniMax M4 (Low), run 1
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `MiniMax Code 0.8.8`
+- **Model ID**: `minimax/MiniMax-M4`
+- **Reasoning Effort**: `Low`
+- **Deliverable**: `index.html`
+- **Code Size**: 93,931 bytes | 2,172 LOC
+- **SHA-256**: `93ace01da24cecee8ef7e84ba6478d87cc0ac1808ba9be6cdec8bb80b18b2db7`
+- **Wall-Clock Duration**: 1649.53s
+- **Agent Turns / Steps**: 1
+- **Tool Calls**: 216
+- **Input Tokens (Uncached)**: 71,203
+- **Cached Read Tokens**: 9,509,452
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 0
+- **Output Tokens**: 155,622
+- **Verification**: FAIL (95.2% — 20/21 checks)
+- **Strategy Score**: 37.73 waves held (mean of five undisclosed seeds: 37.78, 33.03, 41.73, 36.63, 39.48)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 0.0 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
+- **Failed Checks**:
+  - `[Runtime] Cross-Reload Seed-42 Determinism, Backward Seek & Endpoint Hold`: h(tA)=41ad25644d76c73c, backward=6d0b73b2f3e6672c, freshReload=41ad25644d76c73c, endClamp=100/100, endedCanvasFrozen=True
