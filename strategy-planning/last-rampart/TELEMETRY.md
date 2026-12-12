@@ -22,6 +22,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **Codex GPT 6.3 Astra (Low)** | run-3 | Codex CLI 0.177.3 | `Low` | **PASS** (21/21) | 45.18 | **45.18** | 535.3s | 1,238,903 | 1,213,696 | 765 | 20,376 | 31,666 B | `0378c800be83...` |
 | **Codex GPT 6.3 Astra (Medium)** | run-1 | Codex CLI 0.177.3 | `Medium` | **PASS** (21/21) | 45.56 | **45.56** | 734.4s | 2,211,086 | 2,159,232 | 1,738 | 26,806 | 38,481 B | `8ce95cf573f4...` |
 | **Codex GPT 6.3 Astra (Medium)** | run-2 | Codex CLI 0.177.3 | `Medium` | **PASS** (21/21) | 42.85 | **42.85** | 677.0s | 1,365,784 | 1,333,504 | 1,634 | 25,473 | 39,978 B | `4bb08841382e...` |
+| **Codex GPT 6.3 Astra (Medium)** | run-3 | Codex CLI 0.177.3 | `Medium` | **PASS** (21/21) | 43.75 | **43.75** | 669.6s | 2,470,604 | 2,434,944 | 1,306 | 24,879 | 37,582 B | `ff89e9708491...` |
 | **Codex GPT 6.3 Astra (High)** | run-1 | Codex CLI 0.177.3 | `High` | **PASS** (21/21) | 46.01 | **46.01** | 1110.5s | 4,338,141 | 4,284,800 | 4,835 | 40,583 | 53,903 B | `98c8045b7fb9...` |
 | **Codex GPT 6.3 Astra (High)** | run-2 | Codex CLI 0.177.3 | `High` | **PASS** (21/21) | 46.55 | **46.55** | 1096.8s | 4,915,608 | 4,849,408 | 4,588 | 42,862 | 57,364 B | `da7bfd8fe551...` |
 | **Codex GPT 6.3 Astra (XHigh)** | run-1 | Codex CLI 0.177.3 | `XHigh` | **PASS** (21/21) | 47.76 | **47.76** | 1336.6s | 5,467,857 | 5,396,992 | 7,930 | 50,971 | 68,286 B | `3ec4756a4541...` |

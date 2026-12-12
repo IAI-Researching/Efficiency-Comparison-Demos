@@ -1,0 +1,22 @@
+# Benchmark Execution Report: Codex GPT 6.3 Astra (Medium), run 3
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `Codex CLI 0.177.3`
+- **Model ID**: `gpt-6.3-astra`
+- **Reasoning Effort**: `Medium`
+- **Deliverable**: `index.html`
+- **Code Size**: 37,582 bytes | 842 LOC
+- **SHA-256**: `ff89e9708491b5022f8a323e5921edc40db19c000bab04ad9a79b95e8f240769`
+- **Wall-Clock Duration**: 669.60s
+- **Agent Turns / Steps**: 85
+- **Tool Calls**: 74
+- **Input Tokens (Uncached)**: 2,470,604
+- **Cached Read Tokens**: 2,434,944
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 1,306
+- **Output Tokens**: 24,879
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 43.75 waves held (mean of five undisclosed seeds: 44.33, 42.23, 45.13, 44.03, 43.05)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 43.75 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
