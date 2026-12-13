@@ -1,0 +1,25 @@
+# Benchmark Execution Report: MiniMax M4 (Low), run 3
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `MiniMax Code 0.8.8`
+- **Model ID**: `minimax/MiniMax-M4`
+- **Reasoning Effort**: `Low`
+- **Deliverable**: `index.html`
+- **Code Size**: 75,331 bytes | 1,763 LOC
+- **SHA-256**: `7a73337266f1fc5ce3515d5222dd2cae60f07f833429e9f77ffec985de069121`
+- **Wall-Clock Duration**: 2926.40s
+- **Agent Turns / Steps**: 1
+- **Tool Calls**: 287
+- **Input Tokens (Uncached)**: 314,494
+- **Cached Read Tokens**: 12,156,288
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 0
+- **Output Tokens**: 192,260
+- **Verification**: FAIL (90.5% — 19/21 checks)
+- **Strategy Score**: 43.93 waves held (mean of five undisclosed seeds: 44.73, 42.53, 46.33, 41.93, 44.13)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 0.0 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
+- **Failed Checks**:
+  - `[Runtime] Cross-Reload Seed-42 Determinism, Backward Seek & Endpoint Hold`: h(tA)=4dbc421173d689c3, backward=4dbc421173d689c3, freshReload=4dbc421173d689c3, endClamp=100/100, endedCanvasFrozen=True
+  - `[Runtime] Full-Lifecycle Zero JS, Worker, Console & WebGL Errors`: exceptions=["Uncaught TypeError: Cannot read properties of null (reading 'isInterleavedBufferAttribute')", "Uncaught TypeError: Cannot read properties of null (reading 'isInterleavedBufferAttribute')"], errors=[], cdpAsync=[]
