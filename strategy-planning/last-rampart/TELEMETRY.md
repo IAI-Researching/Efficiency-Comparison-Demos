@@ -64,6 +64,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **MiniMax M4 (Low)** | run-3 | MiniMax Code 0.8.8 | `Low` | **FAIL** (19/21) | 43.93 | **0.00** | 2926.4s | 314,494 | 12,156,288 | 0 | 192,260 | 75,331 B | `7a73337266f1...` |
 | **MiniMax M4 (Medium)** | run-1 | MiniMax Code 0.8.8 | `Medium` | **FAIL** (19/21) | 43.97 | **0.00** | 2592.8s | 279,400 | 9,971,968 | 0 | 135,880 | 85,198 B | `1f9363ad3381...` |
 | **MiniMax M4 (Medium)** | run-2 | MiniMax Code 0.8.8 | `Medium` | **PASS** (21/21) | 42.15 | **42.15** | 2774.0s | 313,502 | 13,459,072 | 0 | 195,193 | 92,396 B | `771b466e53c8...` |
+| **MiniMax M4 (Medium)** | run-3 | MiniMax Code 0.8.8 | `Medium` | **PASS** (21/21) | 43.64 | **43.64** | 3052.3s | 339,076 | 16,764,032 | 0 | 177,359 | 94,663 B | `d2631346f608...` |
 | **MiniMax M4 (High)** | run-1 | MiniMax Code 0.8.8 | `High` | **PASS** (21/21) | 44.72 | **44.72** | 2525.2s | 311,722 | 13,343,488 | 0 | 184,819 | 89,504 B | `ed1ac40712db...` |
 | **MiniMax M4 (High)** | run-2 | MiniMax Code 0.8.8 | `High` | **PASS** (21/21) | 42.85 | **42.85** | 3985.3s | 480,277 | 28,008,552 | 0 | 336,320 | 90,391 B | `4a6cc0584262...` |
 | **MiniMax M4 (XHigh)** | run-1 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 45.33 | **45.33** | 6958.1s | 627,101 | 35,602,660 | 0 | 637,121 | 89,315 B | `e642f27e7f05...` |
