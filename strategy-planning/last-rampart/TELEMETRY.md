@@ -60,6 +60,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **Kimi Code K3.1 Pro (Max)** | run-1 | Kimi Code 2.7.3 | `Max` | **PASS** (21/21) | 31.36 | **31.36** | 4183.1s | 168,486 | 9,667,927 | 0 | 112,875 | 55,459 B | `3deb90c16e2f...` |
 | **Kimi Code K3.1 Pro (Max)** | run-2 | Kimi Code 2.7.3 | `Max` | **PASS** (21/21) | 43.72 | **43.72** | 3254.0s | 199,118 | 12,820,274 | 0 | 110,996 | 73,991 B | `b7ecb7740ea9...` |
 | **MiniMax M4 (Low)** | run-1 | MiniMax Code 0.8.8 | `Low` | **FAIL** (20/21) | 37.73 | **0.00** | 1649.5s | 71,203 | 9,509,452 | 0 | 155,622 | 93,931 B | `93ace01da24c...` |
+| **MiniMax M4 (Low)** | run-2 | MiniMax Code 0.8.8 | `Low` | **PASS** (21/21) | 44.56 | **44.56** | 1755.6s | 283,294 | 11,852,416 | 0 | 130,499 | 82,961 B | `c953349d0834...` |
 | **MiniMax M4 (Medium)** | run-1 | MiniMax Code 0.8.8 | `Medium` | **FAIL** (19/21) | 43.97 | **0.00** | 2592.8s | 279,400 | 9,971,968 | 0 | 135,880 | 85,198 B | `1f9363ad3381...` |
 | **MiniMax M4 (High)** | run-1 | MiniMax Code 0.8.8 | `High` | **PASS** (21/21) | 44.72 | **44.72** | 2525.2s | 311,722 | 13,343,488 | 0 | 184,819 | 89,504 B | `ed1ac40712db...` |
 | **MiniMax M4 (XHigh)** | run-1 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 45.33 | **45.33** | 6958.1s | 627,101 | 35,602,660 | 0 | 637,121 | 89,315 B | `e642f27e7f05...` |
