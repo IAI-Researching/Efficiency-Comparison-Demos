@@ -66,6 +66,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **MiniMax M4 (High)** | run-1 | MiniMax Code 0.8.8 | `High` | **PASS** (21/21) | 44.72 | **44.72** | 2525.2s | 311,722 | 13,343,488 | 0 | 184,819 | 89,504 B | `ed1ac40712db...` |
 | **MiniMax M4 (High)** | run-2 | MiniMax Code 0.8.8 | `High` | **PASS** (21/21) | 42.85 | **42.85** | 3985.3s | 480,277 | 28,008,552 | 0 | 336,320 | 90,391 B | `4a6cc0584262...` |
 | **MiniMax M4 (XHigh)** | run-1 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 45.33 | **45.33** | 6958.1s | 627,101 | 35,602,660 | 0 | 637,121 | 89,315 B | `e642f27e7f05...` |
+| **MiniMax M4 (XHigh)** | run-2 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 42.30 | **42.30** | 5588.4s | 551,689 | 19,261,440 | 0 | 408,190 | 114,196 B | `67fe347d0882...` |
 | **DeepSeek v4.1 Flash (Off)** | run-1 | DeepSeek CLI 0.2.2-rc.5 | `Off` | **FAIL** (17/21) | 37.05 | **0.00** | 3350.9s | 239,677 | 130,138,752 | 0 | 319,375 | 104,581 B | `e55447f89b61...` |
 | **DeepSeek v4.1 Flash (Off)** | run-2 | DeepSeek CLI 0.2.2-rc.5 | `Off` | **FAIL** (18/21) | 36.48 | **0.00** | 9445.6s | 1,349,063 | 512,633,600 | 0 | 511,151 | 134,743 B | `8ab3f7060d4c...` |
 | **DeepSeek v4.1 Flash (Low)** | run-1 | DeepSeek CLI 0.2.2-rc.5 | `Low` | **PASS** (21/21) | 44.78 | **44.78** | 2251.7s | 135,505 | 37,578,496 | 0 | 236,569 | 109,308 B | `1cb008313144...` |
