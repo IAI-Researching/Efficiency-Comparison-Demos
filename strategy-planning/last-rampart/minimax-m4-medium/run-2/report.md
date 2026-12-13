@@ -1,0 +1,22 @@
+# Benchmark Execution Report: MiniMax M4 (Medium), run 2
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `MiniMax Code 0.8.8`
+- **Model ID**: `minimax/MiniMax-M4`
+- **Reasoning Effort**: `Medium`
+- **Deliverable**: `index.html`
+- **Code Size**: 92,396 bytes | 2,303 LOC
+- **SHA-256**: `771b466e53c8f52bd3c737f3fe431bd07057e59972e1cbc312abda4cc338c0c1`
+- **Wall-Clock Duration**: 2773.97s
+- **Agent Turns / Steps**: 1
+- **Tool Calls**: 244
+- **Input Tokens (Uncached)**: 313,502
+- **Cached Read Tokens**: 13,459,072
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 0
+- **Output Tokens**: 195,193
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 42.15 waves held (mean of five undisclosed seeds: 45.93, 43.03, 45.73, 41.33, 34.73)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 42.15 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
