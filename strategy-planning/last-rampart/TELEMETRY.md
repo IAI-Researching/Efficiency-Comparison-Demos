@@ -61,6 +61,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **Kimi Code K3.1 Pro (Max)** | run-2 | Kimi Code 2.7.3 | `Max` | **PASS** (21/21) | 43.72 | **43.72** | 3254.0s | 199,118 | 12,820,274 | 0 | 110,996 | 73,991 B | `b7ecb7740ea9...` |
 | **MiniMax M4 (Low)** | run-1 | MiniMax Code 0.8.8 | `Low` | **FAIL** (20/21) | 37.73 | **0.00** | 1649.5s | 71,203 | 9,509,452 | 0 | 155,622 | 93,931 B | `93ace01da24c...` |
 | **MiniMax M4 (Medium)** | run-1 | MiniMax Code 0.8.8 | `Medium` | **FAIL** (19/21) | 43.97 | **0.00** | 2592.8s | 279,400 | 9,971,968 | 0 | 135,880 | 85,198 B | `1f9363ad3381...` |
+| **MiniMax M4 (High)** | run-1 | MiniMax Code 0.8.8 | `High` | **PASS** (21/21) | 44.72 | **44.72** | 2525.2s | 311,722 | 13,343,488 | 0 | 184,819 | 89,504 B | `ed1ac40712db...` |
 | **DeepSeek v4.1 Flash (Off)** | run-1 | DeepSeek CLI 0.2.2-rc.5 | `Off` | **FAIL** (17/21) | 37.05 | **0.00** | 3350.9s | 239,677 | 130,138,752 | 0 | 319,375 | 104,581 B | `e55447f89b61...` |
 | **DeepSeek v4.1 Flash (Off)** | run-2 | DeepSeek CLI 0.2.2-rc.5 | `Off` | **FAIL** (18/21) | 36.48 | **0.00** | 9445.6s | 1,349,063 | 512,633,600 | 0 | 511,151 | 134,743 B | `8ab3f7060d4c...` |
 | **DeepSeek v4.1 Flash (Low)** | run-1 | DeepSeek CLI 0.2.2-rc.5 | `Low` | **PASS** (21/21) | 44.78 | **44.78** | 2251.7s | 135,505 | 37,578,496 | 0 | 236,569 | 109,308 B | `1cb008313144...` |
