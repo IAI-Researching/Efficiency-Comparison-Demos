@@ -1,0 +1,22 @@
+# Benchmark Execution Report: DeepSeek v4.1 Flash (Low), run 2
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `DeepSeek CLI 0.3.0-rc.2`
+- **Model ID**: `deepseek-flash`
+- **Reasoning Effort**: `Low`
+- **Deliverable**: `index.html`
+- **Code Size**: 140,954 bytes | 2,857 LOC
+- **SHA-256**: `8927cfc028d2ede70b1d62341601c87508cd6fdefc5c4e4d1f4596e2bbe42f42`
+- **Wall-Clock Duration**: 1311.39s
+- **Agent Turns / Steps**: 141
+- **Tool Calls**: 140
+- **Input Tokens (Uncached)**: 102,901
+- **Cached Read Tokens**: 26,654,592
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 0
+- **Output Tokens**: 240,090
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 43.47 waves held (mean of five undisclosed seeds: 44.33, 42.93, 43.43, 42.13, 44.53)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 43.47 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
