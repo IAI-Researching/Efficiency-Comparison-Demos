@@ -71,14 +71,6 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **MiniMax M4 (XHigh)** | run-1 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 45.33 | **45.33** | 6958.1s | 627,101 | 35,602,660 | 0 | 637,121 | 89,315 B | `e642f27e7f05...` |
 | **MiniMax M4 (XHigh)** | run-2 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 42.30 | **42.30** | 5588.4s | 551,689 | 19,261,440 | 0 | 408,190 | 114,196 B | `67fe347d0882...` |
 | **MiniMax M4 (XHigh)** | run-3 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 44.59 | **44.59** | 3714.9s | 503,670 | 19,725,312 | 0 | 308,237 | 88,224 B | `28d04064477e...` |
-| **DeepSeek v4.1 Flash (Off)** | run-1 | DeepSeek CLI 0.2.2-rc.5 | `Off` | **FAIL** (17/21) | 37.05 | **0.00** | 3350.9s | 239,677 | 130,138,752 | 0 | 319,375 | 104,581 B | `e55447f89b61...` |
-| **DeepSeek v4.1 Flash (Off)** | run-2 | DeepSeek CLI 0.2.2-rc.5 | `Off` | **FAIL** (18/21) | 36.48 | **0.00** | 9445.6s | 1,349,063 | 512,633,600 | 0 | 511,151 | 134,743 B | `8ab3f7060d4c...` |
-| **DeepSeek v4.1 Flash (Low)** | run-1 | DeepSeek CLI 0.2.2-rc.5 | `Low` | **PASS** (21/21) | 44.78 | **44.78** | 2251.7s | 135,505 | 37,578,496 | 0 | 236,569 | 109,308 B | `1cb008313144...` |
-| **DeepSeek v4.1 Flash (Low)** | run-2 | DeepSeek CLI 0.2.2-rc.5 | `Low` | **PASS** (21/21) | 43.69 | **43.69** | 2622.2s | 127,152 | 48,361,728 | 0 | 315,364 | 111,330 B | `b11ee4f8a213...` |
-| **DeepSeek v4.1 Flash (High)** | run-1 | DeepSeek CLI 0.2.2-rc.5 | `High` | **PASS** (21/21) | 45.65 | **45.65** | 3308.0s | 160,895 | 64,923,392 | 0 | 289,943 | 104,075 B | `eb62f404bca0...` |
-| **DeepSeek v4.1 Flash (High)** | run-2 | DeepSeek CLI 0.2.2-rc.5 | `High` | **PASS** (21/21) | 43.89 | **43.89** | 2630.7s | 101,202 | 45,787,904 | 0 | 287,725 | 108,780 B | `612eb7908e1f...` |
-| **DeepSeek v4.1 Flash (Max)** | run-1 | DeepSeek CLI 0.2.2-rc.5 | `Max` | **PASS** (21/21) | 45.17 | **45.17** | 3370.6s | 117,229 | 39,866,624 | 0 | 341,560 | 153,361 B | `6e9790ccd50f...` |
-| **DeepSeek v4.1 Flash (Max)** | run-2 | DeepSeek CLI 0.2.2-rc.5 | `Max` | **PASS** (21/21) | 44.36 | **44.36** | 3709.2s | 240,441 | 74,743,808 | 0 | 390,258 | 127,418 B | `e19ae869c858...` |
 | **Gemini 4 Hydrogen (Low)** | run-1 | Antigravity CLI 1.5.14 | `Low` | **PASS** (21/21) | 24.04 | **24.04** | 308.4s | 112,205 | 568,969 | 5,893 | 70,758 | 56,456 B | `02667d1feab5...` |
 | **Gemini 4 Hydrogen (Low)** | run-2 | Antigravity CLI 1.5.14 | `Low` | **FAIL** (19/21) | 24.97 | **0.00** | 176.4s | 50,014 | 56,116 | 4,396 | 25,836 | 54,311 B | `15736f89045b...` |
 | **Gemini 4 Hydrogen (Low)** | run-3 | Antigravity CLI 1.5.14 | `Low` | **PASS** (21/21) | 23.33 | **23.33** | 234.1s | 82,621 | 207,222 | 5,884 | 56,141 | 51,128 B | `549146235c6d...` |
