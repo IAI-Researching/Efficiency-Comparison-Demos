@@ -1,0 +1,24 @@
+# Benchmark Execution Report: DeepSeek v4.1 Flash (Off), run 1
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `DeepSeek CLI 0.3.0-rc.2`
+- **Model ID**: `deepseek-flash`
+- **Reasoning Effort**: `Off`
+- **Deliverable**: `index.html`
+- **Code Size**: 129,984 bytes | 2,636 LOC
+- **SHA-256**: `3a4949c44a9b94e9f6605404ff64342232f21bc9cbe82791d4ecffe093c2ffca`
+- **Wall-Clock Duration**: 2977.56s
+- **Agent Turns / Steps**: 778
+- **Tool Calls**: 897
+- **Input Tokens (Uncached)**: 252,050
+- **Cached Read Tokens**: 185,489,024
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 0
+- **Output Tokens**: 333,081
+- **Verification**: FAIL (95.2% — 20/21 checks)
+- **Strategy Score**: 37.55 waves held (mean of five undisclosed seeds: 39.38, 37.05, 36.73, 38.23, 36.35)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 0.0 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
+- **Failed Checks**:
+  - `[Runtime] Cross-Reload Seed-42 Determinism, Backward Seek & Endpoint Hold`: h(tA)=866a96eab3b75019, backward=4389bd67d108292b, freshReload=866a96eab3b75019, endClamp=100/100, endedCanvasFrozen=True
