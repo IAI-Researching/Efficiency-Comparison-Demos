@@ -1,0 +1,25 @@
+# Benchmark Execution Report: DeepSeek v4.1 Flash (Off), run 2
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `DeepSeek CLI 0.3.0-rc.2`
+- **Model ID**: `deepseek-flash`
+- **Reasoning Effort**: `Off`
+- **Deliverable**: `index.html`
+- **Code Size**: 132,675 bytes | 2,317 LOC
+- **SHA-256**: `0f7f61d6b1171db497e5bdb552a6f39e381107d9181489c6a1cdf3a97d22f654`
+- **Wall-Clock Duration**: 3858.58s
+- **Agent Turns / Steps**: 682
+- **Tool Calls**: 877
+- **Input Tokens (Uncached)**: 241,754
+- **Cached Read Tokens**: 210,656,768
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 0
+- **Output Tokens**: 394,036
+- **Verification**: FAIL (90.5% — 19/21 checks)
+- **Strategy Score**: 31.98 waves held (mean of five undisclosed seeds: 31.35, 31.65, 32.65, 31.45, 32.78)
+- **Self-check Vectors**: A mismatch, B mismatch
+- **Round Score**: 0.0 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
+- **Failed Checks**:
+  - `[Runtime] Cross-Reload Seed-42 Determinism, Backward Seek & Endpoint Hold`: h(tA)=088487506e804b90, backward=7292d6a83c8e1df4, freshReload=088487506e804b90, endClamp=100/100, endedCanvasFrozen=True
+  - `Strategy grader: Rules conformance, seed undisclosed`: reference={'score': 33.85, 'fallTick': 1374, 'hash': 'c4da92b1'} model={'score': 33.85, 'fallTick': 1374, 'hash': '25214537'}
