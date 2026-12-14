@@ -72,6 +72,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **MiniMax M4 (XHigh)** | run-2 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 42.30 | **42.30** | 5588.4s | 551,689 | 19,261,440 | 0 | 408,190 | 114,196 B | `67fe347d0882...` |
 | **MiniMax M4 (XHigh)** | run-3 | MiniMax Code 0.8.8 | `XHigh` | **PASS** (21/21) | 44.59 | **44.59** | 3714.9s | 503,670 | 19,725,312 | 0 | 308,237 | 88,224 B | `28d04064477e...` |
 | **DeepSeek v4.1 Flash (Off)** | run-1 | DeepSeek CLI 0.3.0-rc.2 | `Off` | **FAIL** (20/21) | 37.55 | **0.00** | 2977.6s | 252,050 | 185,489,024 | 0 | 333,081 | 129,984 B | `3a4949c44a9b...` |
+| **DeepSeek v4.1 Flash (Low)** | run-1 | DeepSeek CLI 0.3.0-rc.2 | `Low` | **PASS** (21/21) | 45.05 | **45.05** | 2060.9s | 92,240 | 47,303,808 | 0 | 289,872 | 132,340 B | `30fd7a2bfa86...` |
 | **Gemini 4 Hydrogen (Low)** | run-1 | Antigravity CLI 1.5.14 | `Low` | **PASS** (21/21) | 24.04 | **24.04** | 308.4s | 112,205 | 568,969 | 5,893 | 70,758 | 56,456 B | `02667d1feab5...` |
 | **Gemini 4 Hydrogen (Low)** | run-2 | Antigravity CLI 1.5.14 | `Low` | **FAIL** (19/21) | 24.97 | **0.00** | 176.4s | 50,014 | 56,116 | 4,396 | 25,836 | 54,311 B | `15736f89045b...` |
 | **Gemini 4 Hydrogen (Low)** | run-3 | Antigravity CLI 1.5.14 | `Low` | **PASS** (21/21) | 23.33 | **23.33** | 234.1s | 82,621 | 207,222 | 5,884 | 56,141 | 51,128 B | `549146235c6d...` |
