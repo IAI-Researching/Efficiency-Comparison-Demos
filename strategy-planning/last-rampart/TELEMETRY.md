@@ -76,6 +76,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **DeepSeek v4.1 Flash (Off)** | run-3 | DeepSeek CLI 0.3.0-rc.2 | `Off` | **FAIL** (19/21) | 39.78 | **0.00** | 3229.0s | 252,381 | 277,532,288 | 0 | 400,486 | 132,159 B | `1c1d8f2a4ef5...` |
 | **DeepSeek v4.1 Flash (Low)** | run-1 | DeepSeek CLI 0.3.0-rc.2 | `Low` | **PASS** (21/21) | 45.05 | **45.05** | 2060.9s | 92,240 | 47,303,808 | 0 | 289,872 | 132,340 B | `30fd7a2bfa86...` |
 | **DeepSeek v4.1 Flash (Low)** | run-2 | DeepSeek CLI 0.3.0-rc.2 | `Low` | **PASS** (21/21) | 43.47 | **43.47** | 1311.4s | 102,901 | 26,654,592 | 0 | 240,090 | 140,954 B | `8927cfc028d2...` |
+| **DeepSeek v4.1 Flash (Low)** | run-3 | DeepSeek CLI 0.3.0-rc.2 | `Low` | **PASS** (21/21) | 43.12 | **43.12** | 1498.2s | 97,692 | 42,787,712 | 0 | 219,115 | 135,948 B | `9644dc3ce4ae...` |
 | **DeepSeek v4.1 Flash (High)** | run-1 | DeepSeek CLI 0.3.0-rc.2 | `High` | **FAIL** (20/21) | 45.00 | **0.00** | 1890.7s | 100,865 | 50,542,464 | 0 | 314,303 | 162,947 B | `b4457f8d67cb...` |
 | **DeepSeek v4.1 Flash (High)** | run-2 | DeepSeek CLI 0.3.0-rc.2 | `High` | **PASS** (21/21) | 44.25 | **44.25** | 1787.2s | 95,667 | 49,382,528 | 0 | 324,606 | 148,733 B | `b4c374397116...` |
 | **DeepSeek v4.1 Flash (Max)** | run-1 | DeepSeek CLI 0.3.0-rc.2 | `Max` | **PASS** (21/21) | 45.88 | **45.88** | 1732.5s | 103,067 | 46,380,544 | 0 | 285,621 | 135,672 B | `13dea974cc14...` |
