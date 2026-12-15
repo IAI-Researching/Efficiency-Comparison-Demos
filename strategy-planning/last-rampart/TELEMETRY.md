@@ -82,6 +82,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **DeepSeek v4.1 Flash (High)** | run-3 | DeepSeek CLI 0.3.0-rc.2 | `High` | **PASS** (21/21) | 45.96 | **45.96** | 2166.7s | 112,467 | 52,640,256 | 0 | 321,980 | 142,740 B | `1d4125f9440b...` |
 | **DeepSeek v4.1 Flash (Max)** | run-1 | DeepSeek CLI 0.3.0-rc.2 | `Max` | **PASS** (21/21) | 45.88 | **45.88** | 1732.5s | 103,067 | 46,380,544 | 0 | 285,621 | 135,672 B | `13dea974cc14...` |
 | **DeepSeek v4.1 Flash (Max)** | run-2 | DeepSeek CLI 0.3.0-rc.2 | `Max` | **PASS** (21/21) | 46.00 | **46.00** | 2288.5s | 109,678 | 55,078,016 | 0 | 332,871 | 144,738 B | `dce6b36bc1c1...` |
+| **DeepSeek v4.1 Flash (Max)** | run-3 | DeepSeek CLI 0.3.0-rc.2 | `Max` | **PASS** (21/21) | 45.44 | **45.44** | 2541.5s | 131,060 | 81,308,416 | 0 | 388,198 | 159,241 B | `fd5090c20e3d...` |
 | **Gemini 4 Hydrogen (Low)** | run-1 | Antigravity CLI 1.5.14 | `Low` | **PASS** (21/21) | 24.04 | **24.04** | 308.4s | 112,205 | 568,969 | 5,893 | 70,758 | 56,456 B | `02667d1feab5...` |
 | **Gemini 4 Hydrogen (Low)** | run-2 | Antigravity CLI 1.5.14 | `Low` | **FAIL** (19/21) | 24.97 | **0.00** | 176.4s | 50,014 | 56,116 | 4,396 | 25,836 | 54,311 B | `15736f89045b...` |
 | **Gemini 4 Hydrogen (Low)** | run-3 | Antigravity CLI 1.5.14 | `Low` | **PASS** (21/21) | 23.33 | **23.33** | 234.1s | 82,621 | 207,222 | 5,884 | 56,141 | 51,128 B | `549146235c6d...` |
