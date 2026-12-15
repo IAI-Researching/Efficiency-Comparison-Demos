@@ -1,0 +1,25 @@
+# Benchmark Execution Report: DeepSeek v4.1 Flash (Off), run 3
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `DeepSeek CLI 0.3.0-rc.2`
+- **Model ID**: `deepseek-flash`
+- **Reasoning Effort**: `Off`
+- **Deliverable**: `index.html`
+- **Code Size**: 132,159 bytes | 2,450 LOC
+- **SHA-256**: `1c1d8f2a4ef52bd0c5d0320920e65b9a11b2037df6f8136e28e4a184651e1bcb`
+- **Wall-Clock Duration**: 3229.04s
+- **Agent Turns / Steps**: 755
+- **Tool Calls**: 980
+- **Input Tokens (Uncached)**: 252,381
+- **Cached Read Tokens**: 277,532,288
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 0
+- **Output Tokens**: 400,486
+- **Verification**: FAIL (90.5% — 19/21 checks)
+- **Strategy Score**: 39.78 waves held (mean of five undisclosed seeds: 40.23, 41.98, 40.63, 38.23, 37.83)
+- **Self-check Vectors**: A mismatch, B mismatch
+- **Round Score**: 0.0 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
+- **Failed Checks**:
+  - `Strategy grader: Rules conformance, seed 42`: reference={'score': 38.83, 'fallTick': 1573, 'hash': '3b3362b1'} model={'score': 38.4, 'fallTick': 1556, 'hash': 'd6fde040'}
+  - `Strategy grader: Rules conformance, seed undisclosed`: reference={'score': 38.78, 'fallTick': 1571, 'hash': 'ddf58665'} model={'score': 38.78, 'fallTick': 1571, 'hash': '56c92a27'}
