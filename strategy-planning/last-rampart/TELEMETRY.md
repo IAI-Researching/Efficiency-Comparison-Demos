@@ -106,6 +106,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **Gemini 4 Carbon (High)** | run-3 | Antigravity CLI 1.5.18 | `High` | **PASS** (21/21) | 44.06 | **44.06** | 1976.2s | 247,291 | 2,721,895 | 59,253 | 189,111 | 132,755 B | `c328e62e2e95...` |
 | **Gemini Helium (Low)** | run-1 | Antigravity CLI 1.6.0 | `Low` | **PASS** (21/21) | 27.34 | **27.34** | 137.7s | 80,729 | 451,730 | 4,099 | 44,742 | 65,824 B | `0ca6896e2785...` |
 | **Gemini Helium (Low)** | run-2 | Antigravity CLI 1.6.0 | `Low` | **PASS** (21/21) | 27.88 | **27.88** | 138.8s | 76,245 | 272,055 | 3,279 | 50,180 | 73,616 B | `38e3aeabc862...` |
+| **Gemini Helium (Low)** | run-3 | Antigravity CLI 1.6.0 | `Low` | **PASS** (21/21) | 26.50 | **26.50** | 114.0s | 70,419 | 268,490 | 3,769 | 40,344 | 68,168 B | `7224a88a7895...` |
 | **Gemini Helium (Medium)** | run-1 | Antigravity CLI 1.6.0 | `Medium` | **PASS** (21/21) | 41.73 | **41.73** | 219.6s | 115,493 | 764,254 | 9,254 | 68,668 | 92,739 B | `4b28f2430876...` |
 | **Gemini Helium (Medium)** | run-2 | Antigravity CLI 1.6.0 | `Medium` | **PASS** (21/21) | 41.66 | **41.66** | 288.8s | 152,565 | 1,479,902 | 9,878 | 93,064 | 106,904 B | `76d65ff68d1f...` |
 | **Gemini Helium (High)** | run-1 | Antigravity CLI 1.6.0 | `High` | **PASS** (21/21) | 44.00 | **44.00** | 433.7s | 205,389 | 3,279,986 | 22,535 | 128,411 | 127,198 B | `60399a73e761...` |
