@@ -1,0 +1,22 @@
+# Benchmark Execution Report: Gemini Helium (Medium), run 1
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `Antigravity CLI 1.6.0`
+- **Model ID**: `gemini-helium-medium`
+- **Reasoning Effort**: `Medium`
+- **Deliverable**: `index.html`
+- **Code Size**: 92,739 bytes | 2,512 LOC
+- **SHA-256**: `4b28f2430876210b8d2d641c6c5c6add31bb1d5867fc74544d66d0487ce77545`
+- **Wall-Clock Duration**: 219.57s
+- **Agent Turns / Steps**: 20
+- **Tool Calls**: 19
+- **Input Tokens (Uncached)**: 115,493
+- **Cached Read Tokens**: 764,254
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 9,254
+- **Output Tokens**: 68,668
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 41.73 waves held (mean of five undisclosed seeds: 43.50, 41.73, 41.53, 40.73, 41.18)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 41.73 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
