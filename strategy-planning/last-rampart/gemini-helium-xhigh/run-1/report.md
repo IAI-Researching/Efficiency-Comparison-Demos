@@ -1,0 +1,22 @@
+# Benchmark Execution Report: Gemini Helium (XHigh), run 1
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `Antigravity CLI 1.6.0`
+- **Model ID**: `gemini-helium-xhigh`
+- **Reasoning Effort**: `Xhigh`
+- **Deliverable**: `index.html`
+- **Code Size**: 136,958 bytes | 3,644 LOC
+- **SHA-256**: `42873a0bf5735ea658f881b973327e0a7def561c3223127a81d1a79c5e3c0f09`
+- **Wall-Clock Duration**: 968.02s
+- **Agent Turns / Steps**: 61
+- **Tool Calls**: 70
+- **Input Tokens (Uncached)**: 397,857
+- **Cached Read Tokens**: 11,256,502
+- **Cache Creation Tokens**: 0
+- **Thinking / Reasoning Tokens**: 47,210
+- **Output Tokens**: 282,614
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 44.85 waves held (mean of five undisclosed seeds: 45.23, 43.23, 43.13, 46.05, 46.63)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 44.85 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
