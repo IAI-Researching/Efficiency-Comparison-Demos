@@ -112,6 +112,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **Gemini Helium (Medium)** | run-3 | Antigravity CLI 1.6.0 | `Medium` | **PASS** (21/21) | 42.07 | **42.07** | 337.3s | 173,982 | 1,445,406 | 7,712 | 117,019 | 97,903 B | `ac4212f30faa...` |
 | **Gemini Helium (High)** | run-1 | Antigravity CLI 1.6.0 | `High` | **PASS** (21/21) | 44.00 | **44.00** | 433.7s | 205,389 | 3,279,986 | 22,535 | 128,411 | 127,198 B | `60399a73e761...` |
 | **Gemini Helium (High)** | run-2 | Antigravity CLI 1.6.0 | `High` | **PASS** (21/21) | 45.57 | **45.57** | 371.4s | 152,605 | 1,547,570 | 22,296 | 108,447 | 123,449 B | `22f96a035d98...` |
+| **Gemini Helium (High)** | run-3 | Antigravity CLI 1.6.0 | `High` | **PASS** (21/21) | 46.00 | **46.00** | 449.0s | 215,593 | 3,850,026 | 21,417 | 124,359 | 121,128 B | `9239f045f3c0...` |
 | **Gemini Helium (XHigh)** | run-1 | Antigravity CLI 1.6.0 | `XHigh` | **PASS** (21/21) | 44.85 | **44.85** | 968.0s | 397,857 | 11,256,502 | 47,210 | 282,614 | 136,958 B | `42873a0bf573...` |
 | **Gemini Helium (XHigh)** | run-2 | Antigravity CLI 1.6.0 | `XHigh` | **PASS** (21/21) | 45.74 | **45.74** | 879.3s | 293,096 | 7,105,170 | 49,432 | 187,461 | 126,047 B | `2c6ed4500881...` |
 | **Claude Opus 5.5 (Low)** | run-1 | Claude Code 2.1.330 | `Low` | **PASS** (21/21) | 35.95 | **35.95** | 542.5s | 38 | 1,050,941 | 13,717 | 61,054 | 65,536 B | `fb4e37eef443...` |
