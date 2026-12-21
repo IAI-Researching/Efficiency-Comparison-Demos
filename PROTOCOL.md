@@ -55,6 +55,17 @@ Scoring seeds live in the git-ignored `baseline/secret_seeds.json`. Every model 
   Neon high's median moves from 45.47 (run 1) to 45.14 (run 3); Neon xhigh's median is unchanged (47.83, run 2).
 - **2026-12-14, Last Rampart: DeepSeek v4.1 Flash round withdrawn.** DeepSeek updated v4.1 Flash after its round of 2026-11-21 (DeepSeek CLI 0.2.2-rc.5), which had stopped after run 2 of each level. The 8 runs were removed from the repository (they remain in git history) and replaced by a fresh full round of the updated model on DeepSeek CLI 0.3.0-rc.2, three runs per level.
 
+## Host software change: Node.js (2026-11-29)
+
+Node.js was first installed on the benchmark Mac on 2026-11-29 (version 26.13.1, updated to 26.14.0 on 2026-12-10). It is on the path the sandbox gives every agent. The prompt, graders and hidden seeds did not change.
+
+- **Without Node.js:** GPT 6.2 Sol, Gemini 4 Neon, Claude Opus 5.5, Gemini 4 Hydrogen, Claude Sonnet 5.5, Claude Fable 5.2, Kimi K3.1 Pro, GPT 6.2 Astra and Gemini 4 Carbon (99 runs, 2026-11-20 to 2026-11-28). In 62 of them the log shows the agent looking for Node.js and not finding it. Some used another JavaScript engine already on the Mac instead.
+- **With Node.js:** Showdown Match 2, MiniMax M4, GPT 6.3 Astra, DeepSeek v4.1 Flash (December round), Gemini Helium and Claude Sonnet 5.6.
+
+**Why it matters:** many agents write a program that searches for a better strategy before they ship. Node.js makes that easier to set up and may let the search cover more in the same time. The size of any effect on scores has not been measured.
+
+**How to read the results:** no round spans the change, so comparisons between effort levels of one model are unaffected. Compare models across the two groups with caution.
+
 ## Showdown Match 2: each AI at its maximum effort (registered 2026-11-29, before the first run)
 
 A one-off cross-lab match on Last Rampart, fixed in writing here before any of its runs started.
