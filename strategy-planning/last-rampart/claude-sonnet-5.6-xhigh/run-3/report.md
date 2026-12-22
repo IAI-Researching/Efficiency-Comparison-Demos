@@ -1,0 +1,22 @@
+# Benchmark Execution Report: Claude Sonnet 5.6 (XHigh), run 3
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `Claude Code 2.1.354`
+- **Model ID**: `claude-sonnet-5-6`
+- **Reasoning Effort**: `Xhigh`
+- **Deliverable**: `index.html`
+- **Code Size**: 110,872 bytes | 2,505 LOC
+- **SHA-256**: `f8f03d2e48e8e9930cb89153bcedc5cb6802f76b3eaa8a42cbc456ac1792a7d6`
+- **Wall-Clock Duration**: 5212.84s
+- **Agent Turns / Steps**: 166
+- **Tool Calls**: 163
+- **Input Tokens (Uncached)**: 220
+- **Cached Read Tokens**: 18,719,341
+- **Cache Creation Tokens**: 441,224
+- **Thinking / Reasoning Tokens**: 132,463
+- **Output Tokens**: 294,958
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 49.02 waves held (mean of five undisclosed seeds: 49.23, 46.13, 49.83, 50.23, 49.68)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 49.02 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
