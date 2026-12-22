@@ -134,6 +134,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **Claude Sonnet 5.6 (Medium)** | run-1 | Claude Code 2.1.354 | `Medium` | **PASS** (21/21) | 47.43 | **47.43** | 8131.8s | 84 | 4,322,360 | 26,878 | 96,041 | 76,534 B | `71c93a9da5de...` |
 | **Claude Sonnet 5.6 (Medium)** | run-2 | Claude Code 2.1.354 | `Medium` | **PASS** (21/21) | 47.79 | **47.79** | 3673.2s | 74 | 4,268,401 | 32,228 | 109,308 | 81,782 B | `0af8909e0e72...` |
 | **Claude Sonnet 5.6 (Medium)** | run-3 | Claude Code 2.1.354 | `Medium` | **PASS** (21/21) | 48.90 | **48.90** | 4422.2s | 118 | 5,830,543 | 33,659 | 120,839 | 88,013 B | `6d47c92d7f5f...` |
+| **Claude Sonnet 5.6 (High)** | run-1 | Claude Code 2.1.354 | `High` | **PASS** (21/21) | 46.90 | **46.90** | 6559.0s | 128 | 10,117,118 | 58,970 | 160,322 | 95,403 B | `73640eb108c2...` |
 | **Claude Sonnet 5.5 (Low)** | run-1 | Claude Code 2.1.330 | `Low` | **PASS** (21/21) | 38.44 | **38.44** | 650.6s | 30 | 948,605 | 22,912 | 66,457 | 51,318 B | `729db49c5b4a...` |
 | **Claude Sonnet 5.5 (Low)** | run-2 | Claude Code 2.1.330 | `Low` | **PASS** (21/21) | 33.47 | **33.47** | 758.5s | 48 | 2,154,157 | 39,542 | 90,089 | 64,296 B | `e4e02970acf4...` |
 | **Claude Sonnet 5.5 (Low)** | run-3 | Claude Code 2.1.330 | `Low` | **FAIL** (19/21) | 29.20 | **0.00** | 583.7s | 58 | 1,877,770 | 27,773 | 71,812 | 57,023 B | `c935619f8f7f...` |
