@@ -1,0 +1,22 @@
+# Benchmark Execution Report: Claude Opus 5.6 (Low), run 1
+
+- **Benchmark**: `strategy-planning/last-rampart`
+- **Developer Harness**: `Claude Code 2.1.357`
+- **Model ID**: `claude-opus-5-6`
+- **Reasoning Effort**: `Low`
+- **Deliverable**: `index.html`
+- **Code Size**: 87,689 bytes | 1,216 LOC
+- **SHA-256**: `6a9c54f98275f134772cce2c084fde07e46771e343f32e574c960f28f4da924f`
+- **Wall-Clock Duration**: 2875.13s
+- **Agent Turns / Steps**: 81
+- **Tool Calls**: 79
+- **Input Tokens (Uncached)**: 96
+- **Cached Read Tokens**: 6,024,867
+- **Cache Creation Tokens**: 183,790
+- **Thinking / Reasoning Tokens**: 30,562
+- **Output Tokens**: 116,008
+- **Verification**: PASS (100.0% — 21/21 checks)
+- **Strategy Score**: 48.81 waves held (mean of five undisclosed seeds: 49.18, 46.38, 49.10, 49.93, 49.48)
+- **Self-check Vectors**: A match, B match
+- **Round Score**: 48.81 (0 when the run did not ship)
+- **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
