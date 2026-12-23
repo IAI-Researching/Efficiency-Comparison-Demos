@@ -71,6 +71,7 @@ Node.js was first installed on the benchmark Mac on 2026-11-29 (version 26.13.1,
 - **Deviation: run order.** The 12 runs were done level by level (low, medium, high, xhigh; three runs each), not interleaved as described above, with pauses between some runs, on 2026-12-21 and 2026-12-22. A slow drift in the provider's service could therefore line up with effort level. All runs used Claude Code 2.1.354.
 - **Setup fault.** The first launch of xhigh run 1 was cut off when the benchmark login expired. It was archived and re-run, as the attempt policy allows.
 - **Token counts.** All three xhigh runs reached Claude Code's automatic context compaction. Its tokens (about 0.38M per run, mostly cache reads) are missing from `telemetry.json` but are recorded in each run's `raw_output.json`, under `modelUsage`. Including them raises the list-price cost of the three runs by $0.15 to $0.16 each: $7.11, $7.47 and $6.74.
+- **Log edit (2026-12-23).** One account email address in each of the raw logs of xhigh runs 1 and 3 was replaced with `[EMAIL_REDACTED]`, and the log hashes in their `metrics.json` were updated to match. The pages, scores and other telemetry did not change.
 
 ## Showdown Match 2: each AI at its maximum effort (registered 2026-11-29, before the first run)
 
