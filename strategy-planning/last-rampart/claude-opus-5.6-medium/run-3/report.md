@@ -1,22 +1,22 @@
 # Benchmark Execution Report: Claude Opus 5.6 (Medium), run 3
 
 - **Benchmark**: `strategy-planning/last-rampart`
-- **Developer Harness**: `Claude Code 2.1.358`
+- **Developer Harness**: `Claude Code 2.1.357`
 - **Model ID**: `claude-opus-5-6`
 - **Reasoning Effort**: `Medium`
 - **Deliverable**: `index.html`
-- **Code Size**: 92,039 bytes | 1,453 LOC
-- **SHA-256**: `cd0195d9ec356dc13f61adc471e6fb5c4fa8f0f9d931b12e1489be499dbef5d8`
-- **Wall-Clock Duration**: 3102.19s
-- **Agent Turns / Steps**: 62
-- **Tool Calls**: 59
-- **Input Tokens (Uncached)**: 100
-- **Cached Read Tokens**: 6,199,089
-- **Cache Creation Tokens**: 184,326
-- **Thinking / Reasoning Tokens**: 33,363
-- **Output Tokens**: 126,822
+- **Code Size**: 98,839 bytes | 1,565 LOC
+- **SHA-256**: `49c72978b90a57de558aed582a4d66692059ab8dd71f30b17fb0622b654af0f9`
+- **Wall-Clock Duration**: 2994.18s
+- **Agent Turns / Steps**: 100
+- **Tool Calls**: 98
+- **Input Tokens (Uncached)**: 108
+- **Cached Read Tokens**: 7,505,282
+- **Cache Creation Tokens**: 202,980
+- **Thinking / Reasoning Tokens**: 35,411
+- **Output Tokens**: 132,124
 - **Verification**: PASS (100.0% — 21/21 checks)
-- **Strategy Score**: 49.2 waves held (mean of five undisclosed seeds: 49.53, 46.33, 49.80, 50.08, 50.28)
+- **Strategy Score**: 49.49 waves held (mean of five undisclosed seeds: 49.63, 46.73, 50.33, 50.65, 50.13)
 - **Self-check Vectors**: A match, B match
-- **Round Score**: 49.2 (0 when the run did not ship)
+- **Round Score**: 49.49 (0 when the run did not ship)
 - **Unobstructed Viewport**: PASSED (Zero extraneous headers, mastheads, or phase panels)
