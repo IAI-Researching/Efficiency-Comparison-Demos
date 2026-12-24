@@ -129,6 +129,7 @@ is published with its tokens, cost and time and scores 0 ("did not ship"). See P
 | **Claude Opus 5.5 (XHigh)** | run-2 | Claude Code 2.1.330 | `XHigh` | **PASS** (21/21) | 46.93 | **46.93** | 2961.7s | 216 | 22,759,705 | 151,530 | 276,890 | 110,240 B | `cc1818ebfc75...` |
 | **Claude Opus 5.5 (XHigh)** | run-3 | Claude Code 2.1.330 | `XHigh` | **PASS** (21/21) | 47.22 | **47.22** | 3457.2s | 232 | 27,094,511 | 138,763 | 279,691 | 119,339 B | `eb425d92838e...` |
 | **Claude Opus 5.6 (Low)** | run-1 | Claude Code 2.1.357 | `Low` | **PASS** (21/21) | 48.81 | **48.81** | 2875.1s | 96 | 6,024,867 | 30,562 | 116,008 | 87,689 B | `6a9c54f98275...` |
+| **Claude Opus 5.6 (Low)** | run-2 | Claude Code 2.1.357 | `Low` | **PASS** (21/21) | 47.72 | **47.72** | 1913.2s | 80 | 4,993,420 | 28,761 | 117,046 | 91,849 B | `afc6d711296e...` |
 | **Claude Opus 5.6 (Medium)** | run-1 | Claude Code 2.1.357 | `Medium` | **PASS** (21/21) | 49.46 | **49.46** | 4124.4s | 100 | 7,268,389 | 33,002 | 146,333 | 106,629 B | `f805fb1d44e6...` |
 | **Claude Opus 5.6 (High)** | run-1 | Claude Code 2.1.357 | `High` | **PASS** (21/21) | 49.38 | **49.38** | 3540.5s | 94 | 6,190,572 | 40,553 | 145,218 | 107,824 B | `e2a139eb65a3...` |
 | **Claude Opus 5.6 (XHigh)** | run-1 | Claude Code 2.1.357 | `XHigh` | **PASS** (21/21) | 51.02 | **51.02** | 4462.1s | 240 | 23,538,092 | 97,612 | 278,368 | 120,075 B | `2585bb1608d5...` |
