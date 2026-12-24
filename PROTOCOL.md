@@ -60,7 +60,7 @@ Scoring seeds live in the git-ignored `baseline/secret_seeds.json`. Every model 
 Node.js was first installed on the benchmark Mac on 2026-11-29 (version 26.13.1, updated to 26.14.0 on 2026-12-10). It is on the path the sandbox gives every agent. The prompt, graders and hidden seeds did not change.
 
 - **Without Node.js:** GPT 6.2 Sol, Gemini 4 Neon, Claude Opus 5.5, Gemini 4 Hydrogen, Claude Sonnet 5.5, Claude Fable 5.2, Kimi K3.1 Pro, GPT 6.2 Astra and Gemini 4 Carbon (99 runs, 2026-11-20 to 2026-11-28). In 62 of them the log shows the agent looking for Node.js and not finding it. Some used another JavaScript engine already on the Mac instead.
-- **With Node.js:** Showdown Match 2, MiniMax M4, GPT 6.3 Astra, DeepSeek v4.1 Flash (December round), Gemini Helium and Claude Sonnet 5.6.
+- **With Node.js:** Showdown Match 2, MiniMax M4, GPT 6.3 Astra, DeepSeek v4.1 Flash (December round), Gemini Helium, Claude Sonnet 5.6 and Claude Opus 5.6.
 
 **Why it matters:** many agents write a program that searches for a better strategy before they ship. Node.js makes that easier to set up and may let the search cover more in the same time. The size of any effect on scores has not been measured.
 
@@ -72,6 +72,14 @@ Node.js was first installed on the benchmark Mac on 2026-11-29 (version 26.13.1,
 - **Setup fault.** The first launch of xhigh run 1 was cut off when the benchmark login expired. It was archived and re-run, as the attempt policy allows.
 - **Token counts.** All three xhigh runs reached Claude Code's automatic context compaction. Its tokens (about 0.38M per run, mostly cache reads) are missing from `telemetry.json` but are recorded in each run's `raw_output.json`, under `modelUsage`. Including them raises the list-price cost of the three runs by $0.15 to $0.16 each: $7.11, $7.47 and $6.74.
 - **Log edit (2026-12-23).** One account email address in each of the raw logs of xhigh runs 1 and 3 was replaced with `[EMAIL_REDACTED]`, and the log hashes in their `metrics.json` were updated to match. The pages, scores and other telemetry did not change.
+
+## Claude Opus 5.6 round: setup faults, one replaced run and token counts (2026-12-24)
+
+- **Run order.** The 12 runs were interleaved as described above (low, medium, high, xhigh, then repeated) on 2026-12-23 and 2026-12-24, except the redone medium run 3, which ran last. All 12 published runs used Claude Code 2.1.357.
+- **Setup faults.** The first launches of medium run 1 and medium run 3 were cut off when the benchmark login expired. Both were archived and re-run, as the attempt policy allows.
+- **Replaced run: medium run 3.** Claude Code updated itself from 2.1.357 to 2.1.358 before medium run 3 was re-launched, so that build ran to its end on the wrong version. It passed 21 of 21 checks with a score of 49.20 and was published first (commit `a663db7`, whose message wrongly says 2.1.357). By owner decision, made after that score was known, it was redone on 2.1.357 so the whole round uses one version. The redone run stands, whatever its score: PASS, 21 of 21 checks, 49.49. It is recorded as attempt 2. The level's median is 49.46; with the first build it would have been 49.32.
+- **Version lock.** From high run 3 on, the runner starts a fixed copy of the round's Claude Code version, so an automatic update cannot change it.
+- **Token counts.** xhigh runs 1 and 2 reached Claude Code's automatic context compaction. Its tokens (about 0.37M per run, mostly cache reads) are missing from `telemetry.json` but are recorded in each run's `raw_output.json`, under `modelUsage`. Including them raises the list-price cost of those runs by $0.22 and $0.18, to $13.76 and $12.65.
 
 ## Showdown Match 2: each AI at its maximum effort (registered 2026-11-29, before the first run)
 
